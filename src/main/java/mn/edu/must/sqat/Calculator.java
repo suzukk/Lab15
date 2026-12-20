@@ -24,7 +24,7 @@ public final class Calculator {
     }
 
     /**
-     * Хоёр тоог хуваана.
+     * Хоёр бүхэл тоог хуваана. Бутархай хэсгийг тэг рүү тасална.
      *
      * @throws IllegalArgumentException хуваагч тэг байвал
      */
