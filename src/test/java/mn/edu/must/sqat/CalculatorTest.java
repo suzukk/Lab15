@@ -78,4 +78,15 @@ class CalculatorTest {
                 () -> calc.divide(10, 0)
         );
     }
+    @Test
+    @DisplayName("percentOf: энгийн хувь")
+    void percentOfBasic() {
+        assertEquals(25.0, calc.percentOf(25, 100), 0.001);
+    }
+
+    @Test
+    @DisplayName("percentOf: хуваарь тэг")
+    void percentOfZeroDenominator() {
+        assertEquals(0.0, calc.percentOf(25, 0), 0.001);
+    }
 }
